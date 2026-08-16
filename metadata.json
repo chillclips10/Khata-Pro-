@@ -1,0 +1,6 @@
+{
+  "name": "Khata Pro",
+  "description": "Smart Ledger (Khata), POS, Products, and Business Accounting App with Bold Typography theme",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
